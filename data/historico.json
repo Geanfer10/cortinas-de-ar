@@ -918,6 +918,18 @@
       "fora": 4,
       "realizadas_mes": 0,
       "conformidade": 0.0
+    },
+    {
+      "data": "2026-12-24",
+      "total": 17,
+      "operando": 13,
+      "em_dia": 0,
+      "a_vencer": 0,
+      "vencida": 13,
+      "sem_registro": 0,
+      "fora": 4,
+      "realizadas_mes": 0,
+      "conformidade": 0.0
     }
   ],
   "registro_fotos": []
